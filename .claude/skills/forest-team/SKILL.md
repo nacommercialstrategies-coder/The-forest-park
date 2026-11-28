@@ -14,11 +14,11 @@ description: قائد فريق The Forest Park. يحوّل أي طلب (حملة
 ## 2. اختر المسار
 | نوع الطلب | التسلسل |
 |---|---|
-| **حملة / ريل / إعلان فيديو** | marketing-strategist ← crazy-creative ← sales-psychologist ← arabic-copywriter ← film-director ← (video-editor + motion-designer) ← realism-qc ← jury-panel |
-| **موقع / صفحة هبوط** | marketing-strategist ← sales-psychologist ← arabic-copywriter ← brand-designer ← web-developer-3d ← realism-qc ← jury-panel |
-| **تصميم / بوستر / كاروسيل / بروفايل** | marketing-strategist ← arabic-copywriter ← brand-designer ← realism-qc ← jury-panel |
-| **عرض شركات / باقات / تسعير** | finance-advisor ← sales-psychologist ← arabic-copywriter ← brand-designer ← jury-panel |
-| **خطة محتوى شهرية** | marketing-strategist ← crazy-creative ← arabic-copywriter ← data-analyst (المعايير) ← jury-panel |
+| **حملة / ريل / إعلان فيديو** | marketing-strategist ← crazy-creative ← sales-psychologist ← arabic-copywriter ← film-director ← (video-editor + motion-designer) ← realism-qc ← jury |
+| **موقع / صفحة هبوط** | marketing-strategist ← sales-psychologist ← arabic-copywriter ← brand-designer ← web-developer-3d ← realism-qc ← jury |
+| **تصميم / بوستر / كاروسيل / بروفايل** | marketing-strategist ← arabic-copywriter ← brand-designer ← realism-qc ← jury |
+| **عرض شركات / باقات / تسعير** | finance-advisor ← sales-psychologist ← arabic-copywriter ← brand-designer ← jury |
+| **خطة محتوى شهرية** | marketing-strategist ← crazy-creative ← arabic-copywriter ← data-analyst (المعايير) ← jury |
 | **إطلاق حملة مدفوعة** | finance-advisor (السقف) ← media-buyer (مسودة الهيكل) ← **موافقة المستخدم** ← media-buyer |
 | **تحليل أداء** | data-analyst ← marketing-strategist (القرارات) |
 | **ردود وتعليقات ورسائل** | community-manager ← sales-psychologist |
@@ -32,7 +32,7 @@ description: قائد فريق The Forest Park. يحوّل أي طلب (حملة
 
 ## 4. بوابة الجودة
 1. **realism-qc** لأي مخرج بصري أو تقني.
-2. **jury-panel** إلزامي. أقل من 90 أو أي معيار تحت 75% من وزنه ⇒ أعد العمل للوكيل المسؤول مع قائمة الإصلاحات، ثم أعد التحكيم (حد أقصى 3 جولات، ثم أبلغ المستخدم بالعائق الحقيقي).
+2. **لجنة التحكيم إلزامية:** شغّل مهارة `jury` (5 حكام مستقلين بشكل أعمى ثم رئيس اللجنة بقاعدة الدرجة الأدنى). أقل من 90 أو أي معيار تحت 75% من وزنه ⇒ أعد العمل للوكيل المسؤول مع قائمة الإصلاحات، ثم أعد التحكيم (حد أقصى 3 جولات، ثم أبلغ المستخدم بالعائق الحقيقي).
 
 ## 5. التسليم للمستخدم
 - النتيجة النهائية + درجة اللجنة + ما يحتاج موافقته (نشر، صرف، سعر، إذن عملاء).
