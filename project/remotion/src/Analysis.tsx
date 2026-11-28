@@ -305,7 +305,7 @@ const EndCard: React.FC = () => {
 	return (
 		<div style={{position: 'absolute', top: 900, left: 70, right: 150, opacity: o, fontFamily: FONT, fontWeight: 800, direction: 'rtl', textAlign: 'center'}}>
 			<Img src={staticFile('logo_white.png')} style={{height: 150, objectFit: 'contain', marginBottom: 18}} />
-			<div style={{color: '#fff', fontSize: 40, marginBottom: 26}}>+15 تجربة • 260,000 م² من الطبيعة</div>
+			<div style={{color: '#fff', fontSize: 40, marginBottom: 26}}>+20 نشاط • 280,000 م² من الطبيعة</div>
 			<div style={{display: 'inline-block', transform: `scale(${pulse})`, background: LIME, color: INK, fontSize: 52, padding: '14px 34px', borderRadius: 18, lineHeight: 1.3}}>
 				اكتب «تحليل» بالتعليقات
 				<div style={{fontSize: 38, fontWeight: 700}}>ونبعتلك برنامج يوم الفريق</div>
